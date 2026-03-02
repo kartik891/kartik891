@@ -1,4 +1,4 @@
-# Hi, I'm Kartik Shinde 👋
+# Hi, I'm Kartik Shinde
 
 🎓 Third-year B.Tech student  
 💻 Aspiring Software Engineer  
@@ -15,8 +15,8 @@ Currently focused on building scalable applications and preparing for software e
 
 ## 🛠️ Tech Stack
 
-**Languages:** C, C++, JavaScript, PHP, Python  
-**Frontend:** HTML, CSS, React  
+**Languages:** C++, JavaScript 
+**Frontend:** React  
 **Backend:** Node.js, Express.js  
 **Database:** MongoDB, MySQL  
 **Tools:** Git, REST APIs  
@@ -26,7 +26,8 @@ Currently focused on building scalable applications and preparing for software e
 ## 🚀 Featured Projects
 
 ### 🌱 Green-Miles  
-A sustainability-focused platform that encourages eco-friendly commuting habits and tracks environmental impact through structured data handling and analytics.
+E-bike rental platform enabling users to locate nearby bikes, book short-distance rides, and manage
+rental sessions through a responsive web interface.
 
 ### 🔐 ShredSafe  
 A secure data-wiping solution implementing controlled usage models and backend validation to prevent unauthorized distribution and misuse.
