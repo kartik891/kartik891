@@ -1,6 +1,6 @@
 # Hi, I'm Kartik Shinde
 
-🎓 Third-year B.Tech student  
+🎓 Final-year B.Tech student  
 💻 Aspiring Software Engineer  
 
 ---
